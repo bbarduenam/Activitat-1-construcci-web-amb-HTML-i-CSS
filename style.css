@@ -1,0 +1,109 @@
+/* styles.css */
+
+/* Reset de marges i padding */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estils per a la navbar */
+nav {
+    background-color: #900093;
+    padding: 15px;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #950098;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #da07dd;
+}
+
+/* Estils per al contenidor principal */
+
+/* Estils per a les files i columnes */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.col {
+    flex: 1;
+    min-width: 300px;
+    margin: 10px;
+    padding: 20px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+}
+
+/* Estils per a títols i paràgrafs */
+h1, h2 {
+    color: #333;
+    background-color: #900093;
+}
+
+p {
+    color: #666; 
+}
+
+.container-fluid {
+    background-color: #0a58ca !important;
+  
+}
+
+
+.video-container {
+    position: relative;
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+  }
+
+  .video-container video {
+    width: 100%;
+    height: auto;
+  }
+    
+
+    .textvideo {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-size: 2rem;
+        text-align: center;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+
+    .img-small {
+        max-width: 180px;
+      }
+
+     
+#jocs-destacats {
+        background-color: #900093 !important;
+        text-align: center;
+      }
+
+.bg-liga{
+      background-color: #900093 !important;
+}
